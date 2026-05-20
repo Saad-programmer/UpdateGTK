@@ -1,0 +1,6 @@
+
+1/ compiler le fichier:
+gcc -o reverse_parser reverse_parser.c `pkg-config --cflags --libs glib-2.0`
+
+2/ lancer le programme:
+./reverse_parser fichier.c output.html

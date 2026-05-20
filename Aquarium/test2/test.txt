@@ -1,0 +1,1 @@
+gcc -o aquarium3 main.c aquarium.c structures.c `pkg-config --cflags --libs gtk+-3.0 gdk-pixbuf-2.0` -lm -Wall -Wno-unused-parameter -Wno-deprecated-declarations

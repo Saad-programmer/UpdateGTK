@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Aquarium Session</title>
+</head>
+<body>
+    
+    <window title="Aquarium Simulator" width="1400" height="900">
+        <metadata>
+            <total_fish_created>0</total_fish_created>
+            <total_fish_dead>0</total_fish_dead>
+            <total_eats>0</total_eats>
+            <next_fish_id>1</next_fish_id>
+            <next_group_id>1</next_group_id>
+            <paused>false</paused>
+        </metadata>
+        
+        <fish_container>
+
+            <div id="fish_1" class="fish_data">
+                <species>Tropical Fish</species>
+                <x>350.5</x>
+                <y>250.3</y>
+                <vx>1.2</vx>
+                <vy>0.5</vy>
+                <size>30</size>
+                <speed>2.5</speed>
+                <type>0</type>
+                <diet>2</diet>
+                <gender>0</gender>
+                <health>95.0</health>
+                <hunger>25.0</hunger>
+                <energy>80.0</energy>
+                <age>12.5</age>
+                <image_facing>0</image_facing>
+                <image_path></image_path>
+                <group_id>-1</group_id>
+                <is_leader>false</is_leader>
+            </div>
+        </fish_container>
+        
+        <group_container>
+            <div id="group_1" class="group_data">
+                <group_name>School</group_name>
+                <leader_id>1</leader_id>
+                <members>1,2,3,4</members>
+            </div>
+        </group_container>
+        
+        <main_container>
+            <vbox spacing="0">
+                <menu_bar>
+                    <menu_button label="File">
+                        <menu orientation="vertical">
+                            <menu_item label="Save Session">
+                                <menu_item label="Load Session">
+                            </menu>
+                        </menu>
+                    </menu_button>
+                </menu_bar>
+                <hbox spacing="0" homogeneous="false">
+                    <vbox spacing="10" bgcolor="#2c3e50" margin="10">
+                        <button label="➕ Add Fish" bgcolor="#27ae60"/>
+                        <button label="🗑 Delete Selected" bgcolor="#e74c3c"/>
+                        <button label="👥 Create Group" bgcolor="#9b59b6"/>
+                        <button label="➕ Add to Group" bgcolor="#3498db"/>
+                        <button label="❌ Delete Group" bgcolor="#e67e22"/>
+                        <button label="💾 Save Session" bgcolor="#16a085"/>
+                        <button label="📂 Load Session" bgcolor="#16a085"/>
+                    </vbox>
+                    <vbox spacing="10" margin="10">
+                        <label text="Aquarium View" color="#ecf0f1" font="Sans 14 bold"/>
+                        <label id="stats_label" text="🐟 Fish: 0 | Groups: 0" color="#bdc3c7"/>
+                        <label id="selected_label" text="Click on fish to select" color="#bdc3c7"/>
+                    </vbox>
+                </hbox>
+            </vbox>
+        </main_container>
+    </window>
+</body>
+</html>

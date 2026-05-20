@@ -1,0 +1,35 @@
+{
+  "version":1,
+  "total_fish_created":1,
+  "total_fish_dead":0,
+  "total_eats":0,
+  "next_fish_id":2,
+  "next_group_id":1,
+  "width":1920,
+  "height":957,
+  "paused":false,
+  "fish":[
+    {
+      "id":1,
+      "species":"Shark",
+      "x":338.75350952148438,
+      "y":196.77798461914062,
+      "vx":2.3380496501922607,
+      "vy":-0.33268818259239197,
+      "size":60.0,
+      "speed":2.5,
+      "type":1,
+      "diet":1,
+      "gender":0,
+      "health":100.0,
+      "hunger":31.930273056030273,
+      "energy":74.038276672363281,
+      "age":11.930177688598633,
+      "image_facing":1,
+      "image_path":"\/home\/alan\/shark-removebg-preview.png",
+      "group_id":-1,
+      "is_leader":false
+    }
+  ],
+  "groups":[]
+}
